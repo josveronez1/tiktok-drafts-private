@@ -1,0 +1,2 @@
+Appium-Python-Client>=5.3,<6
+Pillow>=10

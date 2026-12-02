@@ -1,0 +1,22 @@
+# Configuração pessoal (UDID, Team ID)
+config.env
+
+# Saídas com prints da conta (privacidade!)
+output/
+logs/
+*.png
+dump_*.txt
+run_log.txt
+appium_log.txt
+
+# Backups locais do script
+*.bak*
+
+# Notas locais do Claude Code (contêm dados da conta)
+CLAUDE.md
+.claude/
+
+__pycache__/
+*.pyc
+.DS_Store
+backups/
